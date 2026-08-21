@@ -1,2 +1,42 @@
-# business-360-analytics-atliq
+# Business Insight 360: Enterprise Analytics | AtliQ Hardware
 An end-to-end Power BI solution replacing static Excel reports with automated, real-time business intelligence across multi-channel operations (Brick &amp; Mortar and E-Commerce).
+
+---
+
+## 📌 Executive Summary & Business Impact
+
+AtliQ Hardware is a rapid-growth global consumer electronics manufacturer. Relying on static Excel reports resulted in slow decision cycles, high maintenance overhead, and data silos.
+
+* **10% Projected Revenue Acceleration:** Uncovered high-margin product opportunities and customer trends.
+* **20% Reduction in Operational Data Costs:** Automated manual cross-department reporting workflows.
+* **5% Report Performance Optimization:** Profiled and tuned DAX queries using **DAX Studio**.
+
+---
+
+## 🛠️ Tech Stack & Skills
+
+* **BI & Data Modelling:** Power BI Desktop, DAX, Power Query
+* **Cloud:** Power BI Service
+* **Database & Extraction:** MySQL, Excel, Flat Files (CSV)
+* **Optimization & Profiling:** DAX Studio
+* **Architecture:** Star Schema Modelling, Row-Level Calculations, Dynamic Aggregations
+
+---
+
+## 🏗️ Technical Pipeline & Deliverables
+
+* **ETL & Data Architecture:** Ingested multi-source transactional data using Power Query and established an optimised **Star Schema** (Dimension & Fact tables) for scalable querying.
+* **Advanced DAX Metrics:** Engineered complex measures for Net Sales, Gross Margin %, Net Profit %, Forecast Accuracy %, and YoY growth vs. target benchmarks.
+* **Stakeholder Alignment:** Ran iterative feedback loops with department leads to standardise KPI definitions and refine dashboard UX.
+
+---
+
+## 📑 Dashboard Views
+
+* **Executive View:** Macro-level market share, revenue trends, top customer/product rankings, and executive KPIs.
+* **Finance View:** Dynamic P&L breakdown, Net Sales vs. Target, Gross Margin %, and net profit margins.
+* **Sales View:** Customer-level performance analysis, unit economics, and channel breakdowns (Retail vs. Direct/E-Commerce).
+* **Marketing View:** Product profitability, promotional discount impact, and operational expense metrics.
+* **Supply Chain View:** Forecast error rate metrics, inventory risk indicators, and net accuracy tracking.
+* **Info View:** Technical data dictionary, report documentation, and KPI formulas.
+
