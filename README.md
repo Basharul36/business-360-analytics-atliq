@@ -3,8 +3,7 @@ An end-to-end Power BI solution replacing static Excel reports with automated, r
 
 **Resources:** https://drive.google.com/drive/folders/1eFZKFiD0kZIx-t6PMLoAdglDJiAWxgNx?usp=drive_link
 
-**Live Dashboard Link:** https://app.powerbi.com/view
-r=eyJrIjoiMGUwYmRmZGMtY2UyZi00MzIyLWIyMjktMjFjYTFiMDE0M2RjIiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9
+**Live Dashboard Link:**https://app.powerbi.com/view?r=eyJrIjoiMGUwYmRmZGMtY2UyZi00MzIyLWIyMjktMjFjYTFiMDE0M2RjIiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9
 ---
 
 ## 📌 Executive Summary & Business Impact
