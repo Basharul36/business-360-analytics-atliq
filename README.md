@@ -1,11 +1,7 @@
 # Business Insight 360: Enterprise Analytics | AtliQ Hardware
 An end-to-end Power BI solution replacing static Excel reports with automated, real-time business intelligence across multi-channel operations (Brick &amp; Mortar and E-Commerce).
 
-**Resources:** https://drive.google.com/drive/folders/1eFZKFiD0kZIx-t6PMLoAdglDJiAWxgNx?usp=drive_link
-
-**Live Dashboard Link:** https://app.powerbi.com/view?r=eyJrIjoiMGUwYmRmZGMtY2UyZi00MzIyLWIyMjktMjFjYTFiMDE0M2RjIiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9
-
-**[Live Interactive Dashboard](https://app.powerbi.com/view?r=eyJrIjoiMGUwYmRmZGMtY2UyZi00MzlyLWIyMjktMjFjYTFIMDE0M2RjIiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9)** | 📁 **[Project Resources & Raw Data](https://drive.google.com/drive/folders/1eFZKFiD0kZIx-t6PMLoAdgIDJiAWxgNx?usp=drive_link)**
+**[Live Interactive Dashboard](https://app.powerbi.com/view?r=eyJrIjoiMGUwYmRmZGMtY2UyZi00MzIyLWIyMjktMjFjYTFiMDE0M2RjIiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9)** | 📁 **[Project Resources & Raw Data](https://drive.google.com/drive/folders/1eFZKFiD0kZIx-t6PMLoAdglDJiAWxgNx?usp=drive_link)**
 ---
 
 ## 📌 Executive Summary & Business Impact
